@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="teacherstyle.css">
+    <style>
+        .sidebar {
+            background: linear-gradient(135deg, #8E2DE2 0%, #4A00E0 100%) !important;
+        }
+
+        .btn-download {
+            padding: 8px 18px;
+            background-color: #FF6B6B;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            box-shadow: 0 4px 6px rgba(255, 107, 107, 0.3);
+        }
+        
+        .btn-download:hover {
+            background-color: #ff5252;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(255, 107, 107, 0.4);
+        }
+
+        .user-profile {
+            background-color: #FFE4E1; 
+            color: #D2386C;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .stat-card {
+            border-top: none;
+            border-left: 6px solid #4D96FF; 
+            border-radius: 12px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+            transition: transform 0.2s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stats-grid .stat-card:nth-child(1) { border-left-color: #FFD93D; }
+        .stats-grid .stat-card:nth-child(2) { border-left-color: #FF6B6B; }
+        .stats-grid .stat-card:nth-child(3) { border-left-color: #6BCB77; }
+
+        .stats-grid .stat-card:nth-child(1) .stat-number { color: #f5b000; }
+        .stats-grid .stat-card:nth-child(2) .stat-number { color: #FF6B6B; }
+        .stats-grid .stat-card:nth-child(3) .stat-number { color: #4db35a; }
+
+        .resource-table th {
+            background-color: #F3F8FF;
+            color: #4D96FF;
+            border-bottom: 2px solid #E2EDFF;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h2>Student Portal</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">My Dashboard</a></li>
+                <li><a href="#">My Courses</a></li>
+                <li><a href="#">Assignments</a></li>
+                <li><a href="#">Grades & Attendance</a></li>
+                <li><a href="#">Events & Services</a></li>
+                <li><a href="#">Profile Settings</a></li>
+                <li><a href="login.html" class="logout">Log Out</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="top-header">
+                <h1>Welcome back, Harsh Vardhan</h1>
+                <div class="user-profile">
+                    <span>CSE (AIML) | 2nd Year</span>
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <h3>Enrolled Courses</h3>
+                    <p class="stat-number">6</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Pending Assignments</h3>
+                    <p class="stat-number">2</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Overall Attendance</h3>
+                    <p class="stat-number">93%</p>
+                </div>
+            </section>
+
+            <section class="subjects-section">
+    <h2>Resources</h2>
+
+    <div class="subjects-grid">
+        
+        <div class="subject-card">
+            <h3>Mathematics</h3>
+            <div class="resource-buttons">
+                <button onclick="window.location.href='s1.pdf'">Syllabus</button>
+                <button onclick="window.location.href='s1.pdf'">PYQs</button>
+                <button onclick="window.location.href='math.html'">Test</button>
+            </div>
+        </div>
+
+        <div class="subject-card">
+            <h3>Web Development</h3>
+            <div class="resource-buttons">
+                <button onclick="window.location.href='s1.pdf'">Syllabus</button>
+                <button onclick="window.location.href='s1.pdf'">PYQs</button>
+                <button onclick="window.location.href='web.html'">Test</button>
+            </div>
+        </div>
+
+        <div class="subject-card">
+            <h3>English</h3>
+            <div class="resource-buttons">
+                <button onclick="window.location.href='s1.pdf'">Syllabus</button>
+                <button onclick="window.location.href='s1.pdf'">PYQs</button>
+                <button onclick="window.location.href='english.html'">Test</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+        </main>
+        
+    </div>
+
+</body>
+</html>

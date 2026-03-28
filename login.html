@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="loginpage_style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <div class="main">
+            <form id="loginForm">
+                <h1>Smart College Resource Portal</h1>
+                
+                <input type="text" class="box" id="email" name="email" placeholder="Email ID" required/>
+                
+                <input type="password" class="box" id="password" name="password" placeholder="Password" required/>
+                
+                <label style="text-align:left; margin-top:10px;">Select Role:</label>
+                <select name="role" id="role">
+                    <option value="student">Student</option>
+                    <option value="faculty">Faculty</option>
+                    <option value="admin">Admin</option>
+                </select>
+                
+                <input type="submit" value="Login" id="submit" />
+                
+                <p id="error" style="color:red;"></p>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value.trim();
+            const role = document.getElementById('role').value;
+            const error = document.getElementById('error');
+
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            const passwordRegex = /^(?=.*[A-Z])(?=.*\d)(?=.*[@._]).{6,}$/;
+
+            if (!emailRegex.test(email)) {
+                error.innerText = "Invalid email format";
+                return;
+            }
+
+            if (!passwordRegex.test(password)) {
+                error.innerText = "Password must contain uppercase, number & special character";
+                return;
+            }
+
+            if (email === "hvg@gmail.com" && password === "Hvgmtg1@" && role === "student") {
+                window.location.href = "student1.html";
+            }
+            else if (email === "as@gmail.com" && password === "As_1_victor" && role === "student") {
+                window.location.href = "student2.html";
+            }
+            else if (email === "ranjithrao@gmail.com" && password === "Webdev.1" && role === "faculty") {
+                window.location.href = "teacherpage.html";
+            }
+            else if (email === "qwerty@gmail.com" && password === "Qwerty@2" && role === "faculty") {
+                window.location.href = "teacherpage.html";
+            }
+            else if (email === "hvgolhani@gmail.com" && password === "Hvgmtg@1" && role === "admin") {
+                window.location.href = "adminpage.html";
+            }
+            else {
+                error.innerText = "Invalid credentials or role!";
+            }
+        });
+    </script>
+</body>
+</html>

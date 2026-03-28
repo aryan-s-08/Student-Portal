@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Dashboard</title>
+    <link rel="stylesheet" href="teacherstyle.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h2>Smart College</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Dashboard</a></li>
+                <li><a href="#">My Resources</a></li>
+                <li><a href="#">Upload New</a></li>
+                <li><a href="#">Student List</a></li>
+                <li><a href="#">Settings</a></li>
+                <li><a href="login.html" class="logout">Log Out</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="top-header">
+                <h1>Welcome, Professor</h1>
+                <div class="user-profile">
+                    <span>Faculty ID: 10101</span>
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Resources Uploaded</h3>
+                    <p class="stat-number">27</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Recent Downloads</h3>
+                    <p class="stat-number">116</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Active Students</h3>
+                    <p class="stat-number">79</p>
+                </div>
+            </section>
+
+            <section class="recent-activity">
+                <h2>Recently Uploaded Resources</h2>
+                <table class="resource-table">
+                    <thead>
+                        <tr>
+                            <th>Resource Name</th>
+                            <th>Subject</th>
+                            <th>Date Uploaded</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Data Structures Syllabus.pdf</td>
+                            <td>Computer Science</td>
+                            <td>Feb 18, 2026</td>
+                            <td><button class="btn-view">View</button></td>
+                        </tr>
+                        <tr>
+                            <td>Algorithm_Notes_Ch1.pptx</td>
+                            <td>Computer Science</td>
+                            <td>Feb 15, 2026</td>
+                            <td><button class="btn-view">View</button></td>
+                        </tr>
+                        <tr>
+                            <td>Assignment_1.docx</td>
+                            <td>Computer Science</td>
+                            <td>Feb 10, 2026</td>
+                            <td><button class="btn-view">View</button></td>
+                        </tr>
+                        <tr>
+                            <td>Assignment_2.docx</td>
+                            <td>Web Programming</td>
+                            <td>Feb 10, 2026</td>
+                            <td><button class="btn-view">View</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        
+    </div>
+
+</body>
+</html>

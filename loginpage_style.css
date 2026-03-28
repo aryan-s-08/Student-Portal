@@ -1,0 +1,96 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f4f7f6;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('loginpagebackground.jpeg');
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.container {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    min-height: 100vh;    
+    width: 100%;
+}
+
+.row {
+    display: flex;
+    justify-content: center; 
+    width: 100%;
+}
+
+.col-mod-3 {
+    display: none; 
+}
+
+.main {
+    background-color: #ffffff;
+    width: 500px; 
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 500;
+}
+
+.box, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #fafafa;
+    transition: border-color 0.3s ease;
+}
+
+.box:focus, select:focus {
+    outline: none;
+    border-color: #3498db;
+    background-color: #fff;
+}
+
+#submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+#submit:hover {
+    background-color: #2980b9; 
+}
+
